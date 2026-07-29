@@ -19,7 +19,7 @@
     "cookie": "^1.1.1",
     "jsonwebtoken": "^9.0.3",
     "leaflet": "^1.9.4",
-    "next": "16.1.6",
+    "next": "16.2.11",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-flagpack": "^2.0.6",
@@ -28,7 +28,7 @@
     "recharts": "^3.7.0",
     "sass": "^1.97.3",
     "stripe": "^20.4.0",
-    "ua-parser-js": "^2.0.9"
+    "ua-parser-js": "^2.0.10"
   },
   "devDependencies": {
     "eslint": "^9",
